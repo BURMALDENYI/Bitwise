@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.flacplay.bitwise">
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+  <!-- нужен только для редактирования тегов (запись в чужие файлы на Android 11+) -->
+  <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+  <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+  <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+  <uses-permission android:name="android.permission.WAKE_LOCK"/>
+  <application android:label="Bitwise" android:icon="@mipmap/ic_launcher" android:requestLegacyExternalStorage="true">
+    <activity android:name="com.flacplay.player.MainActivity" android:configChanges="orientation|screenSize|keyboardHidden" android:launchMode="singleTop">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+      <!-- «Открыть с помощью» для аудиофайлов из файловых менеджеров, мессенджеров и браузера -->
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW"/>
+        <category android:name="android.intent.category.DEFAULT"/>
+        <category android:name="android.intent.category.BROWSABLE"/>
+        <data android:scheme="content"/>
+        <data android:scheme="file"/>
+        <data android:mimeType="audio/*"/>
+        <data android:mimeType="application/ogg"/>
+        <data android:mimeType="application/x-flac"/>
+      </intent-filter>
+    </activity>
+    <service android:name="com.flacplay.player.PlayerService" android:foregroundServiceType="mediaPlayback"/>
+  </application>
+</manifest>

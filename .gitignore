@@ -1,0 +1,21 @@
+# сборка
+classes/
+out/
+res.zip
+classes.dex
+unsigned.apk
+aligned.apk
+*.apk
+*.idsig
+# ключи подписи — НИКОГДА не загружать
+*.keystore
+*.jks
+*.p12
+*.pem
+# мусор
+.DS_Store
+*.tmp
+*.before_*
+irate
+sr
+libplayer-from-apk.so

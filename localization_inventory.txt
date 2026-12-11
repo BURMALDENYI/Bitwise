@@ -1,0 +1,89 @@
+LANGUAGES
+en	English
+ru	Русский
+uk	Українська
+be	Беларуская
+pl	Polski
+de	Deutsch
+fr	Français
+es	Español
+it	Italiano
+pt	Português
+tr	Türkçe
+nl	Nederlands
+cs	Čeština
+sv	Svenska
+ro	Română
+hu	Magyar
+el	Ελληνικά
+bg	Български
+sr	Српски
+da	Dansk
+fi	Suomi
+nb	Norsk
+id	Indonesia
+vi	Tiếng Việt
+th	ไทย
+ja	日本語
+ko	한국어
+zh	中文
+ar	العربية
+hi	हिन्दी
+
+TRANSLATION KEYS
+title	6 existing translations
+artist	6 existing translations
+albumartist	6 existing translations
+album	6 existing translations
+genre	6 existing translations
+year	6 existing translations
+composer	6 existing translations
+folder	6 existing translations
+trackno	6 existing translations
+length	6 existing translations
+format	6 existing translations
+file	6 existing translations
+speed	6 existing translations
+tags	6 existing translations
+tap	6 existing translations
+reset	6 existing translations
+pitch	6 existing translations
+shuffle	3 existing translations
+repeat	3 existing translations
+timer	3 existing translations
+off	3 existing translations
+sh_rand	3 existing translations
+sh_smart	3 existing translations
+sh_album	3 existing translations
+sh_artist	3 existing translations
+sh_genre	3 existing translations
+sh_true	3 existing translations
+rep_all	3 existing translations
+rep_one	3 existing translations
+min	3 existing translations
+end_track	3 existing translations
+custom	3 existing translations
+cancel_timer	3 existing translations
+play_next	3 existing translations
+add_queue	3 existing translations
+liked	3 existing translations
+disliked	3 existing translations
+mostplayed	3 existing translations
+longest	3 existing translations
+recent	3 existing translations
+queue	3 existing translations
+thismonth	3 existing translations
+selected	3 existing translations
+select_all	3 existing translations
+actions	3 existing translations
+cancel	3 existing translations
+menu_this_track	3 existing translations
+select_first	3 existing translations
+added_as_next	3 existing translations
+added_to_queue2	3 existing translations
+marked_liked	3 existing translations
+marked_disliked	3 existing translations
+name_empty_or_exists	3 existing translations
+added_to_playlist2	3 existing translations
+added_to_new_playlist	3 existing translations
+add_to_playlist_title	3 existing translations
